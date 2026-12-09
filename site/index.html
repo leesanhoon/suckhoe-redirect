@@ -1,0 +1,23 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sức Khoẻ đã chuyển sang suckhoe.tanninh.id.vn</title>
+<link rel="canonical" href="https://suckhoe.tanninh.id.vn/">
+<noscript><meta http-equiv="refresh" content="0; url=https://suckhoe.tanninh.id.vn/"></noscript>
+<script>
+(function () {
+  var NEW = 'https://suckhoe.tanninh.id.vn';
+  var path = location.pathname + location.search, hash = location.hash;
+  var url = NEW + path + hash;
+  // Mang dữ liệu đã lưu ở địa chỉ cũ sang (chỉ khi mở trang chính của app)
+  try {
+    var raw = localStorage.getItem('tranhthu-v1');
+    if (raw && (path === '/' || path === '/index.html')) {
+      var b = btoa(unescape(encodeURIComponent(raw)));
+      url = NEW + '/#nhan=' + encodeURIComponent(b) + (hash ? '&to=' + encodeURIComponent(hash) : '');
+    }
+  } catch (e) { }
+  location.replace(url);
+})();
+</script>
+</head><body style="font-family:sans-serif;text-align:center;padding-top:20vh;background:#f4f7f6;color:#1c2b2a">
+App Sức Khoẻ đã chuyển sang <a style="color:#0f766e" href="https://suckhoe.tanninh.id.vn/">suckhoe.tanninh.id.vn</a></body></html>

@@ -1,0 +1,1 @@
+Chuyển hướng tranhthu.tanninh.id.vn → https://suckhoe.tanninh.id.vn (app Sức Khoẻ, repo leesanhoon/tranh-thu-khoe). Mở trang chính sẽ mang theo dữ liệu localStorage `tranhthu-v1` sang địa chỉ mới qua `#nhan=`. Giữ nguyên đường dẫn con (vd /tai-app/).
