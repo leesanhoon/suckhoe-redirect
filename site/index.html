@@ -11,9 +11,9 @@
   // Mang dữ liệu đã lưu ở địa chỉ cũ sang (chỉ khi mở trang chính của app)
   try {
     var raw = localStorage.getItem('tranhthu-v1');
-    if (raw && (path === '/' || path === '/index.html')) {
+    if (raw && (location.pathname === '/' || location.pathname === '/index.html')) {
       var b = btoa(unescape(encodeURIComponent(raw)));
-      url = NEW + '/#nhan=' + encodeURIComponent(b) + (hash ? '&to=' + encodeURIComponent(hash) : '');
+      url = NEW + '/' + location.search + '#nhan=' + encodeURIComponent(b) + (hash ? '&to=' + encodeURIComponent(hash) : '');
     }
   } catch (e) { }
   location.replace(url);
